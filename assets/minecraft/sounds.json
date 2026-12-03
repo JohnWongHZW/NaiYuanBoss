@@ -1,0 +1,553 @@
+{
+  "entity.warden.agitated": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.agitated",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_a",
+        "volume": 0.53,
+        "pitch": 0.95
+      },
+      {
+        "name": "naiyuanboss:warden/impact",
+        "volume": 0.51,
+        "pitch": 0.93
+      }
+    ]
+  },
+  "entity.warden.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.ambient",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/medium_a",
+        "volume": 0.52,
+        "pitch": 0.96
+      },
+      {
+        "name": "naiyuanboss:warden/medium_b",
+        "volume": 0.49,
+        "pitch": 1.05
+      },
+      {
+        "name": "naiyuanboss:warden/short_b",
+        "volume": 0.44,
+        "pitch": 0.89
+      }
+    ]
+  },
+  "entity.warden.angry": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.angry",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/medium_a",
+        "volume": 0.76,
+        "pitch": 0.99
+      },
+      {
+        "name": "naiyuanboss:warden/medium_b",
+        "volume": 0.72,
+        "pitch": 0.94
+      }
+    ]
+  },
+  "entity.warden.attack_impact": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.attack_impact",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_b",
+        "volume": 0.76,
+        "pitch": 1.08
+      },
+      {
+        "name": "naiyuanboss:warden/short_c",
+        "volume": 0.75,
+        "pitch": 1.04
+      }
+    ]
+  },
+  "entity.warden.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.death",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/entrance",
+        "volume": 0.83,
+        "pitch": 0.79
+      }
+    ]
+  },
+  "entity.warden.dig": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.dig",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/medium_b",
+        "volume": 0.56,
+        "pitch": 0.82
+      }
+    ]
+  },
+  "entity.warden.emerge": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.emerge",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/entrance",
+        "volume": 0.79,
+        "pitch": 0.96
+      }
+    ]
+  },
+  "entity.warden.heartbeat": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.heartbeat",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/pulse_a",
+        "volume": 0.18,
+        "pitch": 0.84
+      },
+      {
+        "name": "naiyuanboss:warden/pulse_b",
+        "volume": 0.16,
+        "pitch": 0.89
+      }
+    ]
+  },
+  "entity.warden.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.hurt",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_a",
+        "volume": 0.59,
+        "pitch": 1.16
+      },
+      {
+        "name": "naiyuanboss:warden/short_b",
+        "volume": 0.59,
+        "pitch": 1.12
+      },
+      {
+        "name": "naiyuanboss:warden/short_c",
+        "volume": 0.55,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "entity.warden.listening": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.listening",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_b",
+        "volume": 0.33,
+        "pitch": 0.91
+      },
+      {
+        "name": "naiyuanboss:warden/short_c",
+        "volume": 0.31,
+        "pitch": 0.89
+      }
+    ]
+  },
+  "entity.warden.listening_angry": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.listening_angry",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/impact",
+        "volume": 0.52,
+        "pitch": 0.88
+      },
+      {
+        "name": "naiyuanboss:warden/short_a",
+        "volume": 0.56,
+        "pitch": 0.88
+      }
+    ]
+  },
+  "entity.warden.nearby_close": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.nearby_close",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_a",
+        "volume": 0.24,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "entity.warden.nearby_closer": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.nearby_closer",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_b",
+        "volume": 0.38,
+        "pitch": 0.91
+      }
+    ]
+  },
+  "entity.warden.nearby_closest": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.nearby_closest",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/medium_a",
+        "volume": 0.53,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "entity.warden.roar": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.roar",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/full",
+        "volume": 0.98,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "entity.warden.sniff": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.sniff",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/short_c",
+        "volume": 0.36,
+        "pitch": 0.82
+      },
+      {
+        "name": "naiyuanboss:warden/short_a",
+        "volume": 0.36,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "entity.warden.sonic_boom": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.sonic_boom",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/impact",
+        "volume": 0.91,
+        "pitch": 1.02
+      }
+    ]
+  },
+  "entity.warden.sonic_charge": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.sonic_charge",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/charge",
+        "volume": 0.63,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "entity.warden.step": {
+    "replace": true,
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/pulse_a",
+        "volume": 0.1,
+        "pitch": 0.91
+      },
+      {
+        "name": "naiyuanboss:warden/pulse_b",
+        "volume": 0.1,
+        "pitch": 0.94
+      }
+    ]
+  },
+  "entity.warden.tendril_clicks": {
+    "replace": true,
+    "subtitle": "subtitles.entity.warden.tendril_clicks",
+    "sounds": [
+      {
+        "name": "naiyuanboss:warden/pulse_a",
+        "volume": 0.24,
+        "pitch": 1.16
+      },
+      {
+        "name": "naiyuanboss:warden/pulse_b",
+        "volume": 0.25,
+        "pitch": 1.2
+      }
+    ]
+  },
+  "entity.parrot.imitate.warden": {
+    "replace": true,
+    "subtitle": "subtitles.entity.parrot.imitate.warden",
+    "sounds": [
+      {
+        "name": "mob/warden/tendril_clicks_1",
+        "volume": 0.8,
+        "pitch": 2.0
+      },
+      {
+        "name": "mob/warden/tendril_clicks_2",
+        "volume": 0.8,
+        "pitch": 2.0
+      },
+      {
+        "name": "mob/warden/tendril_clicks_3",
+        "volume": 0.8,
+        "pitch": 2.0
+      },
+      {
+        "name": "mob/warden/tendril_clicks_4",
+        "volume": 0.8,
+        "pitch": 2.0
+      },
+      {
+        "name": "mob/warden/tendril_clicks_5",
+        "volume": 0.8,
+        "pitch": 2.0
+      },
+      {
+        "name": "mob/warden/tendril_clicks_6",
+        "volume": 0.8,
+        "pitch": 2.0
+      }
+    ]
+  },
+  "entity.ender_dragon.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.ambient",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/chuckle",
+        "volume": 0.53,
+        "pitch": 0.99
+      },
+      {
+        "name": "naiyuanboss:dragon/growl",
+        "volume": 0.5,
+        "pitch": 1.09
+      }
+    ]
+  },
+  "entity.ender_dragon.growl": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.growl",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/growl",
+        "volume": 0.84,
+        "pitch": 1.0
+      },
+      {
+        "name": "naiyuanboss:dragon/growl",
+        "volume": 0.82,
+        "pitch": 1.04
+      }
+    ]
+  },
+  "entity.ender_dragon.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.hurt",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/yelp",
+        "volume": 0.74,
+        "pitch": 1.07
+      },
+      {
+        "name": "naiyuanboss:dragon/yelp",
+        "volume": 0.72,
+        "pitch": 1.15
+      }
+    ]
+  },
+  "entity.ender_dragon.flap": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.flap",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/flap",
+        "volume": 0.2,
+        "pitch": 0.91
+      },
+      {
+        "name": "naiyuanboss:dragon/flap",
+        "volume": 0.22,
+        "pitch": 1.02
+      }
+    ]
+  },
+  "entity.ender_dragon.shoot": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.shoot",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/shoot",
+        "volume": 0.69,
+        "pitch": 1.06
+      }
+    ]
+  },
+  "entity.ender_dragon.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.ender_dragon.death",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/finale",
+        "volume": 0.73,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "entity.dragon_fireball.explode": {
+    "replace": true,
+    "subtitle": "subtitles.entity.generic.explode",
+    "sounds": [
+      {
+        "name": "naiyuanboss:dragon/impact",
+        "volume": 0.8,
+        "pitch": 0.98
+      }
+    ]
+  },
+  "entity.wither.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.ambient",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/chuckle",
+        "volume": 0.53,
+        "pitch": 0.94
+      },
+      {
+        "name": "naiyuanboss:wither/chuckle",
+        "volume": 0.51,
+        "pitch": 1.04
+      }
+    ]
+  },
+  "entity.wither.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.hurt",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/yelp",
+        "volume": 0.53,
+        "pitch": 1.08
+      },
+      {
+        "name": "naiyuanboss:wither/yelp",
+        "volume": 0.55,
+        "pitch": 0.98
+      }
+    ]
+  },
+  "entity.wither.shoot": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.shoot",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/shoot",
+        "volume": 0.66,
+        "pitch": 1.01
+      },
+      {
+        "name": "naiyuanboss:wither/shoot",
+        "volume": 0.64,
+        "pitch": 0.93
+      }
+    ]
+  },
+  "entity.wither.break_block": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.shoot",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/shoot",
+        "volume": 0.42,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "entity.wither.spawn": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.spawn",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/chorus",
+        "volume": 0.79,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "entity.wither.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.wither.death",
+    "sounds": [
+      {
+        "name": "naiyuanboss:wither/finale",
+        "volume": 0.77,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "entity.parrot.imitate.ender_dragon": {
+    "replace": true,
+    "subtitle": "subtitles.entity.parrot.imitate.ender_dragon",
+    "sounds": [
+      {
+        "name": "mob/enderdragon/growl1",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/enderdragon/growl2",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/enderdragon/growl3",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/enderdragon/growl4",
+        "pitch": 1.8,
+        "volume": 0.2
+      }
+    ]
+  },
+  "entity.parrot.imitate.wither": {
+    "replace": true,
+    "subtitle": "subtitles.entity.parrot.imitate.wither",
+    "sounds": [
+      {
+        "name": "mob/wither/idle1",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/wither/idle2",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/wither/idle3",
+        "pitch": 1.8,
+        "volume": 0.2
+      },
+      {
+        "name": "mob/wither/idle4",
+        "pitch": 1.8,
+        "volume": 0.2
+      }
+    ]
+  }
+}
